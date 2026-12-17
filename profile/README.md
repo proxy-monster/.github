@@ -36,6 +36,8 @@ claude mcp add --transport http proxy-monster https://mcp.proxy.monster/mcp
 | Repository | What it is |
 |---|---|
 | [**mcp**](https://github.com/proxy-monster/mcp) | Remote MCP server for Claude, ChatGPT, Cursor, VS Code and any MCP client |
+| [**proxy-monster-python**](https://github.com/proxy-monster/proxy-monster-python) | Official Python SDK: `pip install proxy-monster` · ready proxy URLs for requests, httpx and aiohttp |
+| [**proxy-monster-node**](https://github.com/proxy-monster/proxy-monster-node) | Official Node.js / TypeScript SDK: `npm install proxy-monster` · ready proxy URLs for fetch, axios and node-fetch |
 | [**docs**](https://github.com/proxy-monster/docs) | REST API reference, OpenAPI, proxy connection guides, code examples and an agent skill · [Discussions](https://github.com/proxy-monster/docs/discussions) |
 | [**proxy-data**](https://github.com/proxy-monster/proxy-data) | Open data (CC BY 4.0): Proxy KYC Index and crypto payment matrix for 33 proxy providers |
 | [**free-proxy-list**](https://github.com/proxy-monster/free-proxy-list) | Free HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, tested and updated every few minutes |
